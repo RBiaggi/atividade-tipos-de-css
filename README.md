@@ -1,2 +1,2 @@
-# atividade-tipos-de-css
-Aula de Pesquisa e inovação sobre CSS
+# tipos-de-css
+Exercício sobre os tipos de CSS: inline, embutido e externo.
